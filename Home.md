@@ -5,7 +5,7 @@
 ## Core Documentation
 
 *   **[[Architecture Overview]]**: Deep dive into the v2 "ML Systems" design (Split Workers, Redis Streams, Neo4j).
-*   **[[Development Setup]]**: How to run the stack locally with Docker Compose.
+*   **[[Development Setup Guide]]**: How to run the stack locally with Docker Compose.
 *   **[[Contributing]]**: Guidelines for contributing to the Open Core engine.
 
 ## Key Features
