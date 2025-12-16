@@ -1,7 +1,7 @@
 *   [[Home]]
 *   [[Architecture Overview]]
-*   [[Development Setup]]
-*   [[Contributing]]
+*   [[Development Setup Guide ]]
+*   [[Contributing ]]
 
 ### Project Info
 *   [GitHub Repo](https://github.com/PoojasPatel013/Netra)
