@@ -1,39 +1,22 @@
-# NETRA Wiki
+# Welcome to the Netra Wiki
 
-Welcome to the official documentation for **NETRA** — an Attack Surface Management (ASM) platform.
+**Netra** is an AI-Native **Attack Surface Management (ASM)** platform. It uses a distributed, event-driven architecture to continuously discover assets, map them in a Knowledge Graph, and predict security risks using ML.
 
-NETRA continuously discovers assets, models them in a knowledge graph, and applies distributed analysis to help defenders understand and reduce their real-world attack surface.
+## Core Documentation
 
-## What is NETRA?
+*   **[[Architecture Overview]]**: Deep dive into the v2 "ML Systems" design (Split Workers, Redis Streams, Neo4j).
+*   **[[Development Setup]]**: How to run the stack locally with Docker Compose.
+*   **[[Contributing]]**: Guidelines for contributing to the Open Core engine.
 
-NETRA is designed to demonstrate and implement:
-- Continuous asset discovery
-- Event-driven security pipelines
-- Knowledge graph–based security modeling
-- Applied ML for risk analysis and noise reduction
+## Key Features
 
-Unlike traditional scanners, NETRA focuses on **visibility first**, then analysis.
+*   **Recursion & Discovery**: Automates subdomain enumeration and port scanning.
+*   **Knowledge Graph**: Maps relationships (e.g., `Domain -> IP -> Vulnerability`).
+*   **Hybrid Analysis**: Combines modern Python async workers with legacy Ruby scripts.
+*   **ML-Ready**: Dedicated CPU-bound workers for inference and false positive reduction.
 
-## Core Concepts
+## 🔗 Quick Links
 
-- **Assets are dynamic** — discovery never stops
-- **Everything is an event** — Redis Streams power the pipeline
-- **State lives in graphs** — Neo4j represents reality
-- **Analysis is distributed** — ingestion and ML are decoupled
-
-## Wiki Sections
-
-- **Architecture Overview** – system design & data flow
-- **Developer Setup Guide** – local development & debugging
-- **Contributing to NETRA** – how to get involved
-- **Roadmap & Vision** – where the project is going
-
----
-
-## 🤝 Community
-
-- Questions & ideas → **GitHub Discussions**
-- Bugs & tasks → **GitHub Issues**
-- Contributions → **PRs welcome**
-
-NETRA is actively developed and welcomes contributors of all levels.
+*   [GitHub Repository](https://github.com/PoojasPatel013/Netra)
+*   [Discussions](https://github.com/PoojasPatel013/Netra/discussions)
+*   [Issues](https://github.com/PoojasPatel013/Netra/issues)
